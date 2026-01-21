@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "autoboats-24866"
+  },
+  "targets": {
+    "autoboats-24866": {
+      "hosting": {
+        "autoboats": [
+          "autoboats"
+        ]
+      }
+    }
+  }
+}
